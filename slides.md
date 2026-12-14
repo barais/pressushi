@@ -5,10 +5,10 @@ theme: seriph
 # like them? see https://unsplash.com/collections/94734566/slidev
 background: https://cover.sli.dev
 # some information about your slides (markdown enabled)
-title: Researcher, a profession in full transformation
+title: Chercheur, un métier en pleine mutation
 info: |
-  ## Demo: AI-assisted paper review
-  Claude Code + academic Skills + ILaaS — the ESR sovereign cloud
+  ## Démo : review de papier assistée par IA
+  Claude Code + Skills académiques + ILaaS — cloud souverain de l'ESR
 # apply UnoCSS classes to the current slide
 class: text-center
 # https://sli.dev/features/drawing
@@ -28,36 +28,36 @@ comark: true
 duration: 35min
 layout: cover
 ---
-# A journey into the heart of laboratory life
+# Un voyage au coeur de la vie de laboratoire
 
-## AI stops "*simply answering*". It acts, computes, produces hypotheses, experiment plans ...
+## L’IA arrête de "*simplement répondre*". Elle agit, calcule, fabrique des hypothèses, des plans d'expériences ...
 
-*From RAGaRenn to ILaaS: experimenting within the ESR federated cloud*
+*De RAGaRenn vers ILaaS : expérimenter au sein du cloud fédéré de l'ESR*
 
 <div class="pt-12">
 <span class="px-2 py-1 rounded">
-Live demo
+Démo live
 </span>
 </div>
 
-<!-- Notes : Welcome. The title is deliberately broad: it is the opening observation. The presentation itself is a piece of the demonstration (Slidev + agents, written with a model hosted on ILaaS). -->
+<!-- Notes : Accueil. Le titre est volontairement large : c'est le constat de départ. La présentation elle-même est un bout de la démonstration (Slidev + agents, rédigée avec un modèle hébergé sur ILaaS). -->
 
 ---
 layout: center
 ---
 
-# Program
-0. **Disclaimer**
-1. **A few reminders about agentics** — AI stops simply answering. It acts, computes, produces hypotheses, experiment plans ...
-2. **A first demo**
-3. **A trajectory for the ESR** — from RAGaRenn to the ILaaS federation
-     -  The principle: your harness, your tools, your data at home, the brain in a sovereign cloud
-4. **A second demo** — reviewing a research paper *(live)*
-5. **What it changes** for the ESR
-6. **Is all this really reasonable ?**
-7. **What now ?**
+# Au programme
+0. **Disclaimer** 
+1. **Quelques rappels sur l'agentique**  — L’IA arrête de simplement répondre. Elle agit, calcule, fabrique des hypothèses, des plans d'expériences ...
+2. **Une première démo**
+3. **Une trajectoire pour l'ESR** — de RAGaRenn à la fédération ILaaS
+     -  Le principe:  votre harnais, vos outils, vos données chez vous, le cerveau dans un cloud souverain
+4. **Une seconde démo** — la review d'un article de recherche *(live)*
+5. **Ce que ça change** pour l'ESR
+6. **Tout cela est-il bien raisonnable ?**
+7. **Et maintenant ?**
 
-<!-- Notes : Announce that we keep the technical part brief and focus on meaning. -->
+<!-- Notes : Annoncer qu'on garde la partie technique brève et qu'on se concentre sur le sens. -->
 
 
 ---
@@ -70,7 +70,7 @@ image: /img/olivierbarais.png
 **Prof. @Univ. Rennes — IRISA/INRIA**  [🌐](https://olivier.barais.fr)
 
 
-## My areas of expertise
+## Mes domaines d'expertise
 
 - 🔒 Secure Software Supply Chain
 - 🏗️ Dynamic software architecture
@@ -78,6 +78,7 @@ image: /img/olivierbarais.png
 - 🌐 Distributed systems
 - ☁️ Cloud computing
 - 📐 Model-driven engineering
+
 
 
 
@@ -89,7 +90,7 @@ layout: default
 <div class="slide-flex">
 
   <div class="flex-photo-side">
-    <img src="/img/notanai.png" class="flex-photo" alt="Olivier Barais in flex mode" />
+    <img src="/img/notanai.png" class="flex-photo" alt="Olivier Barais en mode flex" />
   </div>
 
   <div class="flex-text">
@@ -97,9 +98,9 @@ layout: default
 # ~~AI~~ Researcher ?
 
 
-> ⚠️ **I am not an AI researcher.**
+> ⚠️ **Je ne suis pas un chercheur en IA.**
 
-My work focuses on software engineering, not AI:
+Mes travaux portent sur l'ingénierie logicielle, pas sur l'IA :
 
 - 🔒 Secure Software Supply Chain
 - 🏗️ Dynamic software architecture
@@ -107,7 +108,7 @@ My work focuses on software engineering, not AI:
 - 🌐 Distributed systems
 - ☁️ Cloud computing
 - 📐 Model-driven engineering
-- 🏴󠁵󠁳󠁩󠁡󠁿 ~~AI…~~
+- 🏴󠁵󠁳󠁩󠁡󠁿 ~~IA…~~
 
 
 </div>
@@ -119,20 +120,20 @@ del { color: red; text-decoration-thickness: 3px; }
 
   .slide-flex {
     display: flex;
-    align-items: center;        /* vertical centering */
+    align-items: center;        /* centrage vertical */
     justify-content: space-between;
     gap: 2rem;
     height: 100%;
   }
   .flex-photo-side {
-    width: 40%;                 /* same proportion as the image-left layout */
+    width: 40%;                 /* même proportion que le layout image-left */
     flex-shrink: 0;
   }
   .flex-photo {
-    width: 100%;                /* -> we see the full width of the image */
-    height: auto;               /* automatic height, NOT full height */
-    max-height: 65vh;           /* optional limit to stay compact */
-    object-fit: contain;        /* guarantees no cropping */
+    width: 100%;                /* -> on voit toute la largeur de l'image */
+    height: auto;               /* hauteur automatique, PAS toute la hauteur */
+    max-height: 65vh;           /* limite facultative pour rester compact */
+    object-fit: contain;        /* garantit aucune coupure */
     border-radius: 12px;
     box-shadow: 0 8px 20px rgba(0,0,0,0.2);
   }
@@ -147,34 +148,36 @@ del { color: red; text-decoration-thickness: 3px; }
 
 
 
+
+
 ---
 layout: two-cols-header
 ---
 
-# 2. From Chatbot to Agent
+# 2. Du Chatbot à l'Agent
 
-The fundamental shift: **talking vs acting**.
+La rupture fondamentale : **parler vs agir**.
 
 ::left::
-### The Chatbot (Passive)
-- **Role:** Advisor, writer, synthesizer
-- **Input:** Pure text (the prompt)
-- **Output:** Pure text (the completion)
-- **External world:** Sealed off, no impact
-- **Limits:**
-  - Doesn't know what happened 5 min ago
-  - Can't book a ticket or close a GitHub issue
+### Le Chatbot (Passif)
+- **Rôle :** Conseiller, rédacteur, synthétiseur
+- **Entrée :** Texte pur (le prompt)
+- **Sortie :** Texte pur (la complétion)
+- **Monde extérieur :** Hermétique, aucun impact
+- **Limites :** 
+  - Ne sait pas ce qui s'est passé il y a 5 min
+  - Ne peut pas réserver un billet ou fermer un ticket GitHub
 
 ::right::
 <div class="ml-4">
 
-### The Agent (Active)
-- **Role:** Operator oriented toward a **goal**
-- **Actions:** Has **side effects**
-  - Reads a database
-  - Writes a file to disk
-  - Calls a payment API
-- **Feedback:** Observes the result of its action and corrects its course on error
+### L'Agent (Actif)
+- **Rôle :** Opérateur orienté vers un **objectif**
+- **Actions :** Dispose d'**effets de bord**
+  - Lit une base de données
+  - Écrit un fichier sur disque
+  - Appelle une API de paiement
+- **Rétroaction :** Observe le résultat de son action et corrige sa trajectoire en cas d'erreur
 
 </div>
 
@@ -182,20 +185,20 @@ The fundamental shift: **talking vs acting**.
 layout: default
 ---
 
-# 2.1. Overview: The 5 pillars of the agent
+# 2.1. Vue d'ensemble : Les 5 piliers de l'agent
 
-An agent is not a monolithic block, but an assembly of 5 interconnected components:
+Un agent n'est pas un bloc monolithique, mais un assemblage de 5 composants interconnectés :
 
 <div class="mt-4 flex justify-center">
 
 ```mermaid {scale: 0.75}
 graph LR
-    subgraph AGENT ["Agentic System"]
-        G[🎯 Goal / Objective] --> B[🧠 Brain : LLM]
-        M[(💾 Memory)] <--> B
-        B <--> T[🛠️ Tools]
+    subgraph AGENT ["Système Agentique"]
+        G[🎯 But / Objectif] --> B[🧠 Cerveau : LLM]
+        M[(💾 Mémoire)] <--> B
+        B <--> T[🛠️ Outils / Tools]
     end
-    T <--> E[🌍 External World / APIs / OS]
+    T <--> E[🌍 Monde Extérieur / APIs / OS]
     
     style B fill:#0d9488,stroke:#14b8a6,stroke-width:2px,color:#fff
     style AGENT fill:#f8fafc,stroke:#cbd5e1,stroke-width:1px
@@ -208,37 +211,37 @@ graph LR
 </div>
 
 <div class="grid grid-cols-5 gap-2 mt-6 text-center text-xs">
-  <div class="p-2 border rounded bg-gray-50 dark:bg-gray-800"><b>1. The Goal</b><br/>The mission & its success criteria</div>
-  <div class="p-2 border rounded bg-teal-50 dark:bg-teal-950 font-bold border-teal-500">2. The Brain<br/>Reasoning & planning</div>
-  <div class="p-2 border rounded bg-gray-50 dark:bg-gray-800"><b>3. The Tools</b><br/>Ability to act and observe</div>
-  <div class="p-2 border rounded bg-gray-50 dark:bg-gray-800"><b>4. The Memory</b><br/>Short-term vs Long-term</div>
-  <div class="p-2 border rounded bg-gray-50 dark:bg-gray-800"><b>5. The Loop</b><br/>Perceive ➔ Decide ➔ Act</div>
+  <div class="p-2 border rounded bg-gray-50 dark:bg-gray-800"><b>1. Le But</b><br/>La mission & ses critères de succès</div>
+  <div class="p-2 border rounded bg-teal-50 dark:bg-teal-950 font-bold border-teal-500">2. Le Cerveau<br/>Raisonnement & planification</div>
+  <div class="p-2 border rounded bg-gray-50 dark:bg-gray-800"><b>3. Les Outils</b><br/>Capacité d'agir et d'observer</div>
+  <div class="p-2 border rounded bg-gray-50 dark:bg-gray-800"><b>4. La Mémoire</b><br/>Court terme vs Long terme</div>
+  <div class="p-2 border rounded bg-gray-50 dark:bg-gray-800"><b>5. La Boucle</b><br/>Percevoir ➔ Décider ➔ Agir</div>
 </div>
 
 ---
 layout: two-cols-header
 ---
 
-# 2.2. The Brain: The LLM as cognitive engine
+# 2.2. Le Cerveau : Le LLM comme moteur cognitif
 
-In the agent, the LLM is not used for its "culture", but as an **orchestrator**.
+Dans l'agent, le LLM n'est pas utilisé pour sa "culture", mais comme **orchestrateur**.
 
 ::left::
-### Its responsibilities:
-- **Intent understanding:** Translate a vague need into a precise action.
-- **Task Planning:** Decompose a complex problem into sequential steps.
-- **Tool selection:** Choose *which* tool to call with *which* formal parameters.
-- **Self-evaluation:** Judge whether the received observation solves the problem or whether to change strategy.
+### Ses responsabilités :
+- **Compréhension d'intention :** Traduire un besoin flou en action précise.
+- **Planification (Task Planning) :** Décomposer un problème complexe en étapes séquentielles.
+- **Sélection d'outils :** Choisir *quel* outil appeler avec *quels* paramètres formels.
+- **Auto-évaluation :** Juger si l'observation reçue résout le problème ou s'il faut changer de stratégie.
 
 ::right::
 <div class="ml-4 p-4 rounded-xl border border-teal-500/30 bg-teal-50 dark:bg-teal-950">
-  <div class="font-bold text-teal-600 mb-2">The right model for the right role</div>
+  <div class="font-bold text-teal-600 mb-2">Le bon modèle pour le bon rôle</div>
   <p class="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">
-    Not all models make good agent "brains":
+    Tous les modèles ne font pas de bons "cerveaux" d'agents :
   </p>
   <ul class="text-xs mt-2 space-y-2">
-    <li><b>Fast models (e.g. Haiku, GPT-4o-mini):</b> very good for simple sub-tasks (extraction, summarizing a tool).</li>
-    <li><b>Reasoning models (<i>e.g.</i> o1, R1, Sonnet, (expensive)):</b> essential for the main orchestration, the backtracking and the detection of execution errors.</li>
+    <li><b>Modèles rapides (ex. Haiku, GPT-4o-mini) :</b> très bons pour les sous-tâches simples (extraction, résumé d'un outil).</li>
+    <li><b>Modèles de raisonnement (<i>ex.</i> o1, R1, Sonnet, (coûteux)) :</b> indispensables pour l'orchestration principale, le backtracking et la détection d'erreurs d'exécution.</li>
   </ul>
 </div>
 
@@ -246,60 +249,60 @@ In the agent, the LLM is not used for its "culture", but as an **orchestrator**.
 layout: default
 ---
 
-# 2.3. The Hands and the Senses: The Tools
+# 2.3. Les Mains et les Sens : Les Outils (Tools)
 
-Without tools, an LLM has no side effect. Tools transform an intention into deterministic computation.
+Sans outils, un LLM n'a aucun effet de bord. Les outils transforment une intention en calcul déterministe.
 
 <div class="grid grid-cols-4 gap-4 mt-6 text-xs">
   <div class="p-3 border rounded bg-gray-50 dark:bg-gray-800">
-    <div class="font-bold text-teal-600 text-sm mb-1">🌐 Web Search & Scraping</div>
-    Access to real-time information, fresh technical documentation, fact-checking.
+    <div class="font-bold text-teal-600 text-sm mb-1">🌐 Recherche Web & Scraping</div>
+    Accès à l'information en temps réel, documentation technique fraîche, vérification de faits.
     <div class="mt-2 text-gray-400 font-mono text-[10px]">Tavily, Perplexity API, Playwright</div>
   </div>
   <div class="p-3 border rounded bg-gray-50 dark:bg-gray-800">
-    <div class="font-bold text-teal-600 text-sm mb-1">💻 Code interpreter</div>
-    Sandboxed execution of generated code to make precise calculations, manipulate files or plot graphs.
+    <div class="font-bold text-teal-600 text-sm mb-1">💻 Interpréteur de code</div>
+    Exécution sandboxée de code généré pour faire des calculs précis, manipuler des fichiers ou tracer des graphes.
     <div class="mt-2 text-gray-400 font-mono text-[10px]">Python REPL, E2B, Docker sandbox</div>
   </div>
   <div class="p-3 border rounded bg-gray-50 dark:bg-gray-800">
-    <div class="font-bold text-teal-600 text-sm mb-1">🗄️ Data / SQL access</div>
-    Querying relational databases or internal business APIs (CRM, ERP, Jira).
+    <div class="font-bold text-teal-600 text-sm mb-1">🗄️ Accès Données / SQL</div>
+    Interrogation de bases relationnelles ou d'APIs métiers internes (CRM, ERP, Jira).
     <div class="mt-2 text-gray-400 font-mono text-[10px]">Text-to-SQL, GraphQL, REST connectors</div>
   </div>
   <div class="p-3 border rounded bg-gray-50 dark:bg-gray-800">
-    <div class="font-bold text-teal-600 text-sm mb-1">🔌 System connectors</div>
-    Direct interaction with the file system, git, or sending e-mails.
+    <div class="font-bold text-teal-600 text-sm mb-1">🔌 Connecteurs Système</div>
+    Intéraction directe avec le système de fichiers, git, ou l'envoi d'e-mails.
     <div class="mt-2 text-gray-400 font-mono text-[10px]">MCP Servers, Bash CLI, GitHub API</div>
   </div>
 </div>
 
 <div class="mt-6 p-3 bg-amber-50 dark:bg-amber-950 border border-amber-400 rounded text-xs">
-  ⚠️ <b>Design rule (heuristic):</b> In direct prompting (all tool signatures in the context), aim for fewer than <b>10-15 tools per agent</b>: beyond that, the selection error rate climbs. If you need to expose far more tools, don't bloat the context: attach a <b>tool retriever</b> (relevant subset selected by search before the LLM call) — you then handle catalogs of several hundred tools.
+  ⚠️ <b>Règle de conception (heuristique) :</b> En prompting direct (toutes les signatures d'outils dans le contexte), visez moins de <b>10-15 outils par agent</b> : au-delà, le taux d'erreur de sélection grimpe. Si vous devez exposer bien plus d'outils, ne gonflez pas le contexte : adossez un <b>retriever d'outils</b> (sous-ensemble pertinent sélectionné par recherche avant l'appel LLM) — on tient alors des catalogues de plusieurs centaines d'outils.
 </div>
 
 ---
 layout: two-cols-header
 ---
 
-# 2.4. Protocol Focus: MCP (Model Context Protocol)
+# 2.4. Zoom Protocole : MCP (Model Context Protocol)
 
-How to avoid the integration hell of the $N$ models with the $M$ tools?
+Comment éviter l'enfer d'intégration des $N$ modèles avec les $M$ outils ?
 
 ::left::
 
 <div>
 
-### The open standard (Anthropic, 2024)
-- **The historical problem:** Every framework (LangChain, LlamaIndex, CrewAI) rewrote its own Jira, GitHub, Postgres... connectors
-- **The MCP solution:** The "USB-C port" of AI. A universal protocol based on **JSON-RPC 2.0**.
-- **The base primitives of an MCP server:**
-  - 🛠️ **Tools:** Functions executable by the model (*actions*)
-  - 📄 **Resources:** Read-only data (*context, logs, files*)
-  - 💬 **Prompts:** Pre-parameterized instruction templates
-  - 🤖 **Sampling:** the server can also request an LLM inference from the client
+### Le standard ouvert (Anthropic, 2024)
+- **Le problème historique :** Chaque framework (LangChain, LlamaIndex, CrewAI) réécrivait ses propres connecteurs Jira, GitHub, Postgres...
+- **La solution MCP :** Le « port USB-C » de l'IA. Un protocole universel basé sur **JSON-RPC 2.0**.
+- **Les primitives de base d'un serveur MCP :**
+  - 🛠️ **Tools :** Fonctions exécutables par le modèle (*actions*)
+  - 📄 **Resources :** Données en lecture seule (*contexte, logs, fichiers*)
+  - 💬 **Prompts :** Modèles d'instructions pré-paramétrés
+  - 🤖 **Sampling :** le serveur peut aussi demander une inférence LLM au client
 </div>
 
-> ⚠️ *Note: open-source protocol (Anthropic, 2024), not a standard from a standardization body (IETF/W3C). The ecosystem evolves fast: agent↔agent interoperability via A2A (2025).*
+> ⚠️ *Précision : protocole open-source (Anthropic, 2024), pas une norme d'organisme de standardisation (IETF/W3C). L'écosystème évolue vite : interopérabilité agent↔agent via A2A (2025).*
 
 
 
@@ -308,15 +311,15 @@ How to avoid the integration hell of the $N$ models with the $M$ tools?
 
 ```mermaid
 graph TD
-    subgraph CLIENT ["Host / Agent Client"]
+    subgraph CLIENT ["Hôte / Client Agent"]
         LLM[Agent / IDE / Claude Desktop]
     end
 
-    subgraph PROTOCOL ["MCP Protocol (JSON-RPC)"]
+    subgraph PROTOCOL ["Protocole MCP (JSON-RPC)"]
         direction TB
-        LLM <-->|Discovery & Calls| S1[MCP GitHub server]
-        LLM <-->|Discovery & Calls| S2[MCP Postgres server]
-        LLM <-->|Discovery & Calls| S3[MCP Local Files server]
+        LLM <-->|Découverte & Appels| S1[Serveur MCP GitHub]
+        LLM <-->|Découverte & Appels| S2[Serveur MCP Postgres]
+        LLM <-->|Découverte & Appels| S3[Serveur MCP Fichiers Locaux]
     end
 
     style CLIENT fill:#f8fafc,stroke:#94a3b8
@@ -325,7 +328,7 @@ graph TD
 ```
 
 <div class="mt-2 p-2 bg-teal-50 dark:bg-teal-950 border border-teal-500/40 rounded text-[11px] text-gray-600 dark:text-gray-300">
-  💡 <b>Benefit:</b> You develop an MCP server for your internal tool <i>once</i>, and it instantly becomes usable by any compatible agent or IDE.
+  💡 <b>Bénéfice :</b> Vous développez un serveur MCP pour votre outil interne <i>une seule fois</i>, et il devient instantanément utilisable par n'importe quel agent ou IDE compatible.
 
 </div>
 <style>
@@ -339,59 +342,59 @@ li {
 layout: default
 ---
 
-# 2.5. Skills (Agent Skills): the procedural memory
+# 2.5. Les Skills (Agent Skills) : la mémoire procédurale
 
-Skills don't connect an agent to tools: they teach it **how to do its job**. Launched by Anthropic in October 2025, published as an **open standard on Dec 18, 2025** (agentskills.io), today supported by **40+ products** (Claude Code, Copilot, pi.dev, Opencode, Hermes, VS Code, Codex, Cursor, Gemini CLI…).
+Les Skills ne connectent pas un agent à des outils : ils lui apprennent **comment faire son travail**. Lancés par Anthropic en octobre 2025, publiés en **standard ouvert le 18 déc. 2025** (agentskills.io), aujourd'hui supportés par **40+ produits** (Claude Code, Copilot, pi.dev, Opencode, Hermes, VS Code, Codex, Cursor, Gemini CLI…).
 
 <div class="grid grid-cols-2 gap-6 mt-4 text-xs">
 
 <div class="p-4 border rounded-xl bg-gray-50 dark:bg-gray-800">
 
-### Principle
+### Principe
 
-- A **Skill = a folder** containing a **`SKILL.md`** file (YAML `name` + `description` frontmatter, then Markdown instructions) + optional scripts, references and assets.
-- **Progressive loading:** at startup, the agent only loads the **frontmatter** (≈ 100 tokens per Skill). The full instructions are only read **if the user's request "matches" the description**.
-- ➜ You can install dozens of Skills at **near-zero context cost**.
+- Un **Skill = un dossier** contenant un fichier **`SKILL.md`** (frontmatter YAML `name` + `description`, puis des instructions Markdown) + scripts, références et assets optionnels.
+- **Chargement progressif :** au démarrage, l'agent ne charge que le **frontmatter** (≈ 100 tokens par Skill). Les instructions complètes ne sont lues que **si la demande de l'utilisateur « matche » la description**.
+- ➜ On peut installer des dizaines de Skills **à coût de contexte quasi nul**.
 
-### Where to store them
+### Où les ranger
 - `.claude/skills/`, `.github/skills/`, `.agents/skills/`
-- Committed to the git repo → **immediate team sharing, versioned**.
+- Commités dans le repo git → **partage d'équipe immédiat, versionnés**.
 
 </div>
 
 <div class="p-1 border-1 border-sky-500 rounded-xl bg-sky-50 dark:bg-sky-950">
 
-### The difference with MCP (to remember)
+### La différence avec MCP (à retenir)
 
 <table class="text-xs w-full">
   <thead>
     <tr class="border-b">
       <th class="text-left py-1">Primitive</th>
-      <th class="text-left py-1">Role</th>
-      <th class="text-left py-1">Context cost</th>
+      <th class="text-left py-1">Rôle</th>
+      <th class="text-left py-1">Coût de contexte</th>
     </tr>
   </thead>
   <tbody>
     <tr class="border-b">
       <td class="py-1 font-bold">Skills</td>
-      <td class="py-1">Procedural know-how (how to do)</td>
-      <td class="py-1">≈ 0 tokens at rest, loaded on demand</td>
+      <td class="py-1">Savoir-faire procédural (comment faire)</td>
+      <td class="py-1">≈ 0 token au repos, chargé à la demande</td>
     </tr>
     <tr class="border-b">
       <td class="py-1 font-bold">MCP</td>
-      <td class="py-1">External connectivity (tools, data, APIs)</td>
-      <td class="py-1">Heavy: ~55k tokens for 5 servers / 58 tools (before <i>tool search</i> −85 %)</td>
+      <td class="py-1">Connectivité externe (outils, données, APIs)</td>
+      <td class="py-1">Lourd : ~55k tokens pour 5 serveurs / 58 outils (avant <i>tool search</i> −85 %)</td>
     </tr>
     <tr>
       <td class="py-1 font-bold">CLAUDE.md</td>
-      <td class="py-1">Permanent context (loaded at every session)</td>
-      <td class="py-1">Always loaded → keep it short</td>
+      <td class="py-1">Contexte permanent (chargé à chaque session)</td>
+      <td class="py-1">Toujours chargé → à garder court</td>
     </tr>
   </tbody>
 </table>
 
-### They compose
-A Skill can <b>pilot an MCP server</b>: define which tools to call, in which order and with which interleaved checks (reference by full name, e.g. `BigQuery:bigquery_schema`).
+### Ils se composent
+Un Skill peut <b>pilotater un serveur MCP</b> : définir quels outils appeler, dans quel ordre et avec quelles vérifications intercalées (référence par nom complet, ex. `BigQuery:bigquery_schema`).
 
 </div>
 
@@ -414,13 +417,15 @@ td {
   </style>
 
 
+
+
 ---
 layout: default
 ---
 
-# 2.5. Writing a Skill: anatomy of a `SKILL.md`
+# 2.5. Écrire un Skill : anatomie d'un `SKILL.md`
 
-The **description** is the routing key: it is on it alone that the agent decides to load the Skill. It must describe *what* the Skill does **and** *when to use it*, in the 3rd person, with the vocabulary the user actually types.
+La **description** est la clé de routage : c'est sur elle seule que l'agent décide de charger le Skill. Elle doit décrire *ce que fait* le Skill **et** *quand l'utiliser*, à la 3ᵉ personne, avec le vocabulaire que tape réellement l'utilisateur.
 
 <div class="grid grid-cols-2 gap-6 mt-4 items-start">
 
@@ -429,34 +434,34 @@ The **description** is the routing key: it is on it alone that the agent decides
 <div class="text-sky-400 font-bold">// .claude/skills/document-academique/SKILL.md</div>
 --<br/>
 name: document-academique<br/>
-description: Write and format an academic <br/>
-&nbsp;&nbsp;document (capsule, course, dissertation) to<br/>
-&nbsp;&nbsp;the university's standards. Use as soon as a<br/>
-&nbsp;&nbsp;course .md file, a summary or a defense is<br/>
-&nbsp;&nbsp;requested.<br/>
+description: Rédiger et mettre en forme un document <br/>
+&nbsp;&nbsp;pédagogique (capsule, cours, mémoire) aux normes<br/>
+&nbsp;&nbsp;de l'université. À utiliser dès qu'un fichier .md<br/>
+&nbsp;&nbsp;de cours, une synthèse ou une soutenance est<br/>
+&nbsp;&nbsp;demandé(e).<br/>
 allowed-tools: Bash Read Write<br/>
 --<br/>
 <br/>
-# Writing an academic document<br/>
-1. Read the style reference: `references/style-guide.md`.<br/>
-2. Retrieve the thematic outline in `references/plan.md`.<br/>
-3. Structure: intro ➔ 3 parts ➔ summary ➔ quiz.<br/>
-4. Respect the domain vocabulary (no marketing).<br/>
-5. End with a call to "factual verification".<br/>
+# Rédaction d'un document académique<br/>
+1. Lire le référentiel de style : `references/style-guide.md`.<br/>
+2. Récupérer le plan thématique dans `references/plan.md`.<br/>
+3. Structurer : intro ➔ 3 parties ➔ synthèse ➔ quiz.<br/>
+4. Respecter le vocabulaire du domaine (pas de marketing).<br/>
+5. Terminer par un appel à « vérification factuelle ».<br/>
 
-<div class="text-sky-400 font-bold">// references/style-guide.md (loaded on demand)</div>
-Capsule ≤ 12 min, slides ≤ 15, code must be executable…
+<div class="text-sky-400 font-bold">// references/style-guide.md (chargé à la demande)</div>
+Capsule ≤ 12 min, slides ≤ 15, code doit être exécutable…
 
 </div>
 
 <div class="text-xs space-y-2">
 
 <div class="p-3 border rounded bg-gray-50 dark:bg-gray-800">
-  <b>✍️ Good practices</b>
+  <b>✍️ Bonnes pratiques</b>
   <ul class="mt-1 space-y-1">
-    <li>Keep a body <b>&lt; 500 lines / ~5 000 tokens</b>; split the rest into linked reference files 1 level deep.</li>
-    <li>Restrict with `allowed-tools` (e.g. `Bash Read`): write limit = security limit.</li>
-    <li>Share via versioning through `.claude/skills/`; generate the scaffold with the official `skill-creator` Skill.</li>
+    <li>Garde un corps <b>< 500 lignes / ~5 000 tokens</b> ; découpe le reste en fichiers de référence liés à 1 niveau.</li>
+    <li>Restreins avec `allowed-tools` (ex. `Bash Read`) : limite d'écriture = limite de sécurité.</li>
+    <li>Partage par versionnement via `.claude/skills/` ; génère le scaffold avec le Skill officiel `skill-creator`.</li>
   </ul>
 </div>
 
@@ -483,9 +488,9 @@ td {
 layout: default
 ---
 
-# 2.5. Writing a Skill: anatomy of a `SKILL.md`
+# 2.5. Écrire un Skill : anatomie d'un `SKILL.md`
 
-The **description** is the routing key: it is on it alone that the agent decides to load the Skill. It must describe *what* the Skill does **and** *when to use it*, in the 3rd person, with the vocabulary the user actually types.
+La **description** est la clé de routage : c'est sur elle seule que l'agent décide de charger le Skill. Elle doit décrire *ce que fait* le Skill **et** *quand l'utiliser*, à la 3ᵉ personne, avec le vocabulaire que tape réellement l'utilisateur.
 
 <div class="grid grid-cols-2 gap-6 mt-4 items-start">
 
@@ -494,23 +499,23 @@ The **description** is the routing key: it is on it alone that the agent decides
 <div class="text-sky-400 font-bold">// .claude/skills/document-academique/SKILL.md</div>
 --<br/>
 name: document-academique<br/>
-description: Write and format an academic <br/>
-&nbsp;&nbsp;document (capsule, course, dissertation) to<br/>
-&nbsp;&nbsp;the university's standards. Use as soon as a<br/>
-&nbsp;&nbsp;course .md file, a summary or a defense is<br/>
-&nbsp;&nbsp;requested.<br/>
+description: Rédiger et mettre en forme un document <br/>
+&nbsp;&nbsp;pédagogique (capsule, cours, mémoire) aux normes<br/>
+&nbsp;&nbsp;de l'université. À utiliser dès qu'un fichier .md<br/>
+&nbsp;&nbsp;de cours, une synthèse ou une soutenance est<br/>
+&nbsp;&nbsp;demandé(e).<br/>
 allowed-tools: Bash Read Write<br/>
 --<br/>
 <br/>
-# Writing an academic document<br/>
-1. Read the style reference: `references/style-guide.md`.<br/>
-2. Retrieve the thematic outline in `references/plan.md`.<br/>
-3. Structure: intro ➔ 3 parts ➔ summary ➔ quiz.<br/>
-4. Respect the domain vocabulary (no marketing).<br/>
-5. End with a call to "factual verification".<br/>
+# Rédaction d'un document académique<br/>
+1. Lire le référentiel de style : `references/style-guide.md`.<br/>
+2. Récupérer le plan thématique dans `references/plan.md`.<br/>
+3. Structurer : intro ➔ 3 parties ➔ synthèse ➔ quiz.<br/>
+4. Respecter le vocabulaire du domaine (pas de marketing).<br/>
+5. Terminer par un appel à « vérification factuelle ».<br/>
 
-<div class="text-sky-400 font-bold">// references/style-guide.md (loaded on demand)</div>
-Capsule ≤ 12 min, slides ≤ 15, code must be executable…
+<div class="text-sky-400 font-bold">// references/style-guide.md (chargé à la demande)</div>
+Capsule ≤ 12 min, slides ≤ 15, code doit être exécutable…
 
 </div>
 
@@ -518,16 +523,16 @@ Capsule ≤ 12 min, slides ≤ 15, code must be executable…
 
 
 <div class="p-3 border-2 border-amber-400 rounded bg-amber-50 dark:bg-amber-950">
-  <b>⚠️ Security (supply chain)</b>
+  <b>⚠️ Sécurité (chaîne d'approvisionnement)</b>
   <ul class="mt-1 space-y-1">
-    <li>A SKILL.md is readable Markdown: **read it before installing**, audit the embedded scripts (undocumented network calls, self-declared metadata).</li>
-    <li>Keep guardrails with `PreToolUse` Hooks (block `rm`, `curl | sh`) and a working directory limited to the project.</li>
-    <li>Prefer `anthropics/skills` and verified editors (Vercel, Trail of Bits…).</li>
+    <li>Un SKILL.md est du Markdown lisible : **lisez-le avant installation**, auditez les scripts embarqués (appels réseau non documentés, métadonnées auto-déclarées).</li>
+    <li>Gardez des garde-fous Hooks `PreToolUse` (bloquer `rm`, `curl | sh`) et un répertoire de travail limité au projet.</li>
+    <li>Privilégiez `anthropics/skills` et les éditeurs vérifiés (Vercel, Trail of Bits…).</li>
   </ul>
 </div>
 <div class="mt-3 p-2 bg-sky-50 dark:bg-sky-950 border border-sky-400/40 rounded text-center text-xs">
-  💡 a Skill is a text file that is <i>sovereign, portable, versioned</i>, it works with 40+ agents, on-premise as well as in the cloud.  <BR/>
-  It is our shared "business procedure".
+  💡 un Skill est un fichier texte <i>souverain, portable, versionné</i>, il fonctionne avec 40+ agents, chez nous comme dans le cloud.  <BR/>
+  C'est notre « procédure métier » partagée.
 </div>
 
 </div>
@@ -550,47 +555,48 @@ td {
   </style>
 
 
+
 ---
 layout: default
 ---
 
-# 2.6. The Harness : the agent's armor
+# 2.6. Le Harnais (Harness) : L'armure de l'agent
 
 <div class="text-teal-600 font-semibold mb-1">
-  "You never release a bare LLM into the wild: you lock it inside a strict software harness."
+  « On ne lâche jamais un LLM nu dans la nature : on l'enferme dans un harnais logiciel strict. »
 </div>
 
-The **harness** is the deterministic software framework that drives, constrains and monitors the agent during its lifecycle. It fulfills two vital functions:
+Le **harnais** est le cadre logiciel déterministe qui pilote, bride et surveille l'agent pendant son cycle de vie. Il remplit deux fonctions vitales :
 
 <div class="grid grid-cols-2 gap-2 mt-1 text-xs">
 
 <div class="p-2 border-2 border-teal-500 rounded-xl bg-teal-50 dark:bg-teal-950">
-  <div class="font-bold text-sm text-teal-600 mb-1">🛡️ 1. The Execution Harness (Runtime)</div>
-  <div class="text-gray-500 mb-3 italic">Guarantee security and stability in production</div>
+  <div class="font-bold text-sm text-teal-600 mb-1">🛡️ 1. Le Harnais d'Exécution (Runtime)</div>
+  <div class="text-gray-500 mb-3 italic">Garantir la sécurité et la stabilité en production</div>
 
   <ul class="space-y-1">
-    <li><b>Budget guardrails:</b> Strict token ($) cap and per-session timeouts.</li>
-    <li><b>Critical action interception:</b> Block destructive commands (<code>DROP TABLE</code>, <code>rm</code>) and force human validation (*Human-in-the-loop*).</li>
-    <li><b>Environment isolation:</b> Code execution in a sealed sandbox (MicroVM / ephemeral Docker).</li>
-    <li><b>Telemetry & Tracing:</b> Step-by-step capture (OpenTelemetry) to replay runs in case of a bug.</li>
+    <li><b>Garde-fous de budget :</b> Plafond strict de tokens ($) et timeout temporel par session.</li>
+    <li><b>Interception des actions critiques :</b> Bloquer les commandes destructrices (<code>DROP TABLE</code>, <code>rm</code>) et forcer une validation humaine (*Human-in-the-loop*).</li>
+    <li><b>Isolation d'environnement :</b> Exécution du code dans une sandbox étanche (MicroVM / Docker éphémère).</li>
+    <li><b>Télémétrie & Tracing :</b> Capture pas-à-pas (OpenTelemetry) pour rejouer les runs en cas de bug.</li>
   </ul>
 </div>
 
 <div class="p-2 border rounded-xl bg-gray-50 dark:bg-gray-800">
-  <div class="font-bold text-sm text-indigo-500 mb-2">🧪 2. The Evaluation Harness (Eval)</div>
-  <div class="text-gray-500 mb-3 italic">Measure performance scientifically</div>
+  <div class="font-bold text-sm text-indigo-500 mb-2">🧪 2. Le Harnais d'Évaluation (Eval)</div>
+  <div class="text-gray-500 mb-3 italic">Mesurer scientifiquement la performance</div>
 
   <ul class="space-y-1">
-    <li><b>Reproducible test bench:</b> Replay the agent on a set of frozen scenarios (e.g. SWE-bench-like benchmarks).</li>
-    <li><b>Regression detection:</b> Check that a prompt or model change does not break 15% of passing cases.</li>
-    <li><b>Automated asserters:</b> Check the final state of the system rather than the produced text (e.g: <i>"does the repo's unit test pass?"</i>).</li>
+    <li><b>Banc d'épreuve reproductible :</b> Rejouer l'agent sur un ensemble de scénarios figés (ex. benchmarks style SWE-bench).</li>
+    <li><b>Détection de régressions :</b> Vérifier qu'un changement de prompt ou de modèle ne casse pas 15% des cas passants.</li>
+    <li><b>Asserters automatisés :</b> Vérifier l'état final du système plutôt que le texte produit (ex: <i>« le test unitaire du repo passe-t-il au vert ? »</i>).</li>
   </ul>
 </div>
 
 </div>
 
 <div class="mt-6 p-2 bg-gray-100 dark:bg-gray-800 rounded text-center text-xs font-mono">
-  👉 <b>Remember this engineer's rule:</b> The intelligence is in the model, but the industrial reliability is in the <u>harness</u>.
+  👉 <b>Retenez cette règle d'ingénieur :</b> L'intelligence est dans le modèle, mais la fiabilité industrielle est dans le <u>harnais</u>.
 </div>
 
 <style>
@@ -617,23 +623,23 @@ zoom: 0.98
 ---
 
 
-# 2.7. Summary of the Agentic Vocabulary
+# 2.7. Synthèse du Vocabulaire Agentique
 
 <div class="p-2 bg-teal-50 dark:bg-teal-950 border border-teal-500 rounded-xl space-y-1">
-  <div class="font-bold text-teal-600 text-lg">The complete anatomy of an Agent:</div>
+  <div class="font-bold text-teal-600 text-lg">L'anatomie complète d'un Agent :</div>
   <ul class="text-sm space-y-2">
-    <li>🧠 <b>Brain:</b> The LLM drives <i>control</i> (plan, selection, transition); its "culture" serves its decisions, not the output. Delegate exact computation to the tools — for reliability, not incapacity.</li>
-    <li>🛠️ <b>Tools:</b> Rigorous typed functions (API, Sandbox, SQL) that provide <b>action</b>, <b>observation</b> and deterministic accuracy.</li>
-    <li>💾 <b>Memory:</b> Short-term (pruned scratchpad) for the current run; Long-term (Vector / Key-Value / Graph) for persistence.</li>
-    <li>🎯 <b>Goal:</b> Measurable objective, decomposed into sub-steps, with explicit stop conditions (<code>FINAL_ANSWER</code>, <code>max_iterations</code>).</li>
-    <li>🔁 <b>Cycle:</b> Iterative loop <code>Perceive ➔ Reason ➔ Act ➔ Observe</code> — structured, framed, but where each decision remains <b>stochastic</b>.</li>
-    <li>🛡️ <b>Harness:</b> The <u>cross-cutting</u> armor that <b>drives, constrains, isolates and evaluates</b> the agent — it is what guarantees industrial reliability (the model is intelligent, the harness is safe).</li>
-    <li>🔒 <b>Security:</b> Any tool output is <b>data, never an instruction</b> (anti-injection) — least privilege, human validation on sensitive actions.</li>
+    <li>🧠 <b>Cerveau :</b> Le LLM pilote le <i>contrôle</i> (plan, sélection, transition) ; sa « culture » sert ses décisions, pas la sortie. Déléguez le calcul exact aux outils — par fiabilité, pas par incapacité.</li>
+    <li>🛠️ <b>Outils :</b> Fonctions typées rigoureuses (API, Sandbox, SQL) qui fournissent l'<b>action</b>, l'<b>observation</b> et l'exactitude déterministe.</li>
+    <li>💾 <b>Mémoire :</b> Court terme (scratchpad élagué) pour l'exécution en cours ; Long terme (Vector / Key-Value / Graph) pour la persistance.</li>
+    <li>🎯 <b>But :</b> Objectif mesurable, décomposé en sous-étapes, avec conditions d'arrêt explicites (<code>FINAL_ANSWER</code>, <code>max_iterations</code>).</li>
+    <li>🔁 <b>Cycle :</b> Boucle itérative <code>Percevoir ➔ Raisonner ➔ Agir ➔ Observer</code> — structurée, encadrée, mais dont chaque décision reste <b>stochastique</b>.</li>
+    <li>🛡️ <b>Harnais :</b> L'armure <u>transversale</u> qui <b>pilote, bride, isole et évalue</b> l'agent — c'est lui qui garantit la fiabilité industrielle (le modèle est intelligent, le harnais est sûr).</li>
+    <li>🔒 <b>Sécurité :</b> Toute sortie d'outil est une <b>donnée, jamais une instruction</b> (anti-injection) — privilèges minimaux, validation humaine sur les actions sensibles.</li>
   </ul>
 </div>
 
 <div class="mt-6 text-center text-sm text-gray-500">
-  <div class="font-medium text-teal-600">In one sentence: <i>an agent = a controlled LLM, a memory, tools — and a harness that makes the whole reliable.</i></div>
+  <div class="font-medium text-teal-600">En une phrase : <i>un agent = un LLM sous contrôle, une mémoire, des outils — et un harnais qui rend l'ensemble fiable.</i></div>
 </div>
 
 
@@ -641,152 +647,152 @@ zoom: 0.98
 
 ----
 
-# 3. 🎬 Live demo & en route to the national strategy
+# 3. 🎬 Démo live & en route vers la stratégie nationale
 
 <div class="grid grid-cols-2 gap-4 text-sm mt-4">
 
 <div class="border-t-4 border-green-500 rounded-lg p-4 shadow-sm">
-  <div class="font-bold text-green-700 mb-2">✍️ Demo — the thank-you letter</div>
+  <div class="font-bold text-green-700 mb-2">✍️ Démo — la lettre de remerciement</div>
   <ul class="space-y-1.5">
-    <li>A harness (<b>Hermes</b>), the brain (<b>ILaaS</b>)</li>
-    <li>No skill but an mcp with wordcraft</li>
-    <li>The agent <b>drafts a thank-you letter</b> — tailored tone, clean structure, in seconds/minutes</li>
-    <li><b>Human in the loop</b> : the signature and the final word remain ours</li>
+    <li>Un harnais (<b>Hermes</b>), le cerveau (<b>ILaaS</b>)</li>
+    <li>Aucun skill mais un mcp avec wordcraft</li>
+    <li>L'agent <b>draft une lettre de remerciement</b> — ton adapté, structure propre, en quelques secondes/minutes</li>
+    <li><b>Humain dans la boucle</b> : la signature et le dernier mot restent nôtres</li>
   </ul>
-  <div class="mt-3 text-xs opacity-70">→ The same setup produces very different artifacts: only the <b>competence</b> or <b>tools</b> available to the agent change.</div>
+  <div class="mt-3 text-xs opacity-70">→ Le même dispositif produit des artefacts très différents : seule la <b>compétence</b> ou les <b>outils</b> à disposition de l'agent changent.</div>
 </div>
 
 <div v-click class="border-t-4 border-blue-500 rounded-lg p-4 shadow-sm">
-  <div class="font-bold text-blue-700 mb-2">What trajectory for the ESR</div>
+  <div class="font-bold text-blue-700 mb-2">Quelle trajectoire pour l'ESR</div>
   <ul class="space-y-1.5">
-    <li>Toward a federated infrastructure <b>open to the whole ESR</b></li>
+    <li>Vers une infrastructure fédérée <b>ouverte à l'ensemble de l'ESR</b></li>
   </ul>
-  <div class="mt-3 text-xs opacity-70">→ From a set of local initiatives (<i>e.g.</i> RAGaRenn) to a <b>national, shared and sovereign foundation</b>.</div>
+  <div class="mt-3 text-xs opacity-70">→ D'un ensemble d'initiatives locales (<i>e.g.</i> RAGaRenn) à un <b>socle national, mutualisé et souverain</b>.</div>
 </div>
 
 </div>
 
 
-<!-- Notes : This slide bridges the technical (the agent) and the political (the scale). The thank-you letter shows the setup applies to the lab's administrative work, not just to research. We link to the national project: same infrastructure, same skills, pooled. -->
+<!-- Notes : Cette slide fait le pont entre la technique (l'agent) et le politique (l'échelle). La lettre de remerciement montre que le dispositif s'applique à la besogne administrative du labo, pas seulement à la recherche. On relie au projet national : même infrastructure, mêmes compétences, mutualisées. -->
 
 ---
 
-# 3. And why not simply subscribe ?
+# 3. Et pourquoi pas tout simplement s'abonner ?
 
 <div class="text-lg text-gray-600 mb-4">
-The honest question to ask. And the answer depends less on the <b>model</b> than on <b>who hosts it</b>?
+La question honnête à se poser. Et la réponse tient moins au <b>modèle</b> qu'à <b>qui l'héberge</b>?
 </div>
 
 <div class="grid grid-cols-2 gap-4 text-sm mt-4">
 
 <div class="border-t-4 border-green-500 rounded-lg p-4 shadow-sm">
-  <div class="font-bold text-green-700 mb-2">Agreed: yes, it's excellent</div>
+  <div class="font-bold text-green-700 mb-2">D'accord : oui, c'est excellent</div>
   <ul class="space-y-1.5">
-    <li>🥇 Top-level models worldwide</li>
-    <li>🎨 Polished, ready-to-use tooling</li>
-    <li>⚡ Near-immediate startup</li>
+    <li>🥇 Des modèles au meilleur niveau mondial</li>
+    <li>🎨 Un outillage soigné et prêt à l'emploi</li>
+    <li>⚡ Une mise en route quasi immédiate</li>
   </ul>
-  <div class="mt-3 text-xs opacity-70">The path of least resistance is real — which is why it needs a <b>substantive argument</b>, not a reflex.</div>
+  <div class="mt-3 text-xs opacity-70">Le chemin de moindre résistance est réel — c'est pourquoi il faut un <b>argument de fond</b>, pas un réflexe.</div>
 </div>
 
 <div class="border-t-4 border-amber-500 rounded-lg p-4 shadow-sm">
-  <div class="font-bold text-amber-700 mb-2">But, for a public service: three brakes</div>
+  <div class="font-bold text-amber-700 mb-2">Mais, pour un service public : trois freins</div>
   <ul class="space-y-1.5">
-    <li>🔒 <b>Sovereignty</b> — papers, medical or student data, code, negotiations… transit outside our control, toward a foreign private player.</li>
-    <li>💶 <b>Cost</b> — a per-seat license, 1000+ staff, a bill that grows with usage and a subscription dependency.</li>
-    <li>🕳️ <b>Data leak</b> — each prompt exposes sensitive fragments we neither control nor retrieve.</li>
+    <li>🔒 <b>Souveraineté</b> — articles, données médicales ou étudiantes, code, négociations… transitent hors de notre contrôle, vers un acteur privé étranger.</li>
+    <li>💶 <b>Coût</b> — une licence par tête, ~1000+ personnels, facture qui croît avec l'usage et une dépendance à l'abonnement.</li>
+    <li>🕳️ <b>Fuite de données</b> — chaque prompt expose des fragments sensibles qu'on ne maîtrise ni ne récupère.</li>
   </ul>
 </div>
 
 </div>
 
 <div class="mt-6 p-3 bg-gray-100 rounded-lg text-center text-sm">
-This is the heart of the ILaaS answer: <b>open-weight models, the same tools</b>, hosted in infrastructure the ESR controls
+C'est le cœur de la réponse ILaaS : <b>des modèles <i>poids ouverts</i>, les mêmes outils</b>, hébergés dans une infrastructure que l'ESR maîtrise
 </div>
 
-<!-- Notes : We anticipate the most frequent counter-argument ("why make life complicated?"). We immediately concede the quality so as not to be caricatural, then set out the three brakes that belong to the public-service mission: sovereignty, shareable cost, confidentiality. Naturally continues into the RAGaRenn → ILaaS trajectory. -->
+<!-- Notes : On anticipe la contre-argumentation la plus fréquente (« pourquoi se compliquer la vie ? »). On concède d'emblée la qualité pour ne pas être caricatural, puis on pose les trois freins qui relèvent de la mission de service public : souveraineté, coût mutualisable, confidentialité. Enchaîne naturellement sur la trajectoire RAGaRenn → ILaaS. -->
 
 ---
 
-# 4. The trajectory: from RAGaRenn to ILaaS
+# 4. La trajectoire : de RAGaRenn à ILaaS
 
 <div class="grid grid-cols-4 gap-3 text-sm mt-6">
 
 <div class="border rounded-lg p-3 shadow-sm">
-<b>2024</b><br/>🚀 <b>RAGaRenn</b> (Univ. Rennes)<br/><span class="text-xs">Open source RAG assistant, hosted at the Brittany ESR regional datacenter (Eskemm Data)</span>
+<b>2024</b><br/>🚀 <b>RAGaRenn</b> (Univ. Rennes)<br/><span class="text-xs">Assistant RAG open source, hébergé au datacenter régional de l'ESR breton (Eskemm Data)</span>
 </div>
 
 <div class="border rounded-lg p-3 shadow-sm">
-<b>Early 2025</b><br/>🤝 <b>ILaaS Federation</b><br/><span class="text-xs">Pooling of institutions sharing the same findings</span>
+<b>Début 2025</b><br/>🤝 <b>Fédération ILaaS</b><br/><span class="text-xs">Mutualisation d'établissements partageant les mêmes constats</span>
 </div>
 
 <div class="border rounded-lg p-3 shadow-sm">
-<b>Today</b><br/>🌍 <b>~80 institutions</b><br/><span class="text-xs">An operational federated infrastructure, open to the whole ESR, 200+ applications
-Consortium expansion from 5 to 24 partners</span>
+<b>Aujourd'hui</b><br/>🌍 <b>~80 établissements</b><br/><span class="text-xs">Une infrastructure fédérée opérationnelle, ouverte à l'ensemble de l'ESR, 200+ applications
+Extension du consortium de 5 à 24 partenaires</span>
 
 </div>
 
 <div class="border rounded-lg p-3 shadow-sm">
-<b>Tomorrow</b><br/>🛣️ <b>2026 roadmap</b><br/><span class="text-xs">Prospects for national pooling —  CINES (GENCI), AMUE, DINUM</span>
+<b>Demain</b><br/>🛣️ <b>Feuille de route 2026</b><br/><span class="text-xs">Perspectives de mutualisation nationale —  CINES (GENCI), AMUE, DINUM</span>
 </div>
 
 </div>
 
 <div class="mt-6 p-3 bg-gray-100 rounded-lg text-center">
-An alternative AI: <b>sovereign, sober, resilient, trustworthy</b> — vs commercial solutions
+Une IA alternative : <b>souveraine, sobre, résiliente, de confiance</b> — face aux solutions commerciales
 </div>
 
 <div class="mt-6 p-3 bg-gray-100 rounded-lg text-center">
-A dynamic: <b>initially driven by the University</b> — with support from lab colleagues in their spare time
+Une dynamique  : <b>à l'origine portée par l'Université</b> — avec un soutien de collègues du laboratoire à leurs heures perdues
 </div>
 
 
-<!-- Notes : RAGaRenn = the local starting point. ILaaS = the collective scaling-up. We emphasize: same findings, bottom-up and federative approach, ministry support. -->
+<!-- Notes : RAGaRenn = le point de départ local. ILaaS = la mise à l'échelle collective. On souligne : même constat, démarche ascendante et fédérative, soutien du ministère. -->
 
 ---
 layout: center
 ---
 
-# 4. ILaaS, the principle in one sentence
+# 4. ILaaS, le principe en une phrase
 
 <div class="text-xl font-bold my-4">
-Your <span class="text-primary">interface</span> stays at home,<br/>
-the <span class="text-primary">intelligence</span> goes into a federated and sovereign cloud.
+Votre <span class="text-primary">interface</span> reste chez vous,<br/>
+l'<span class="text-primary">intelligence</span> part dans un cloud fédéré et souverain.
 </div>
 
 <div class="grid grid-cols-3 gap-4 text-sm mt-6">
-  <div class="border rounded-lg p-3 shadow-sm">💻 <b>The client software</b><br/>AnythingLLM, Claude Code, Hermes, pi.dev, … installed on your machine, with your habits</div>
-  <div class="border rounded-lg p-3 shadow-sm">🔌 <b>The API</b><br/>a simple "link", an open standard (OpenAI / Anthropic format)</div>
-  <div class="border rounded-lg p-3 shadow-sm">🧠 <b>The model</b><br/>hosted on the ILaaS federated infrastructure</div>
+  <div class="border rounded-lg p-3 shadow-sm">💻 <b>Le logiciel client</b><br/>AnythingLLM, Claude Code, Hermes, pi.dev, … installés sur votre machine, avec vos habitudes</div>
+  <div class="border rounded-lg p-3 shadow-sm">🔌 <b>L'API</b><br/>un simple « lien », un standard ouvert (format OpenAI / Anthropic)</div>
+  <div class="border rounded-lg p-3 shadow-sm">🧠 <b>Le modèle</b><br/>hébergé sur l'infrastructure fédérée ILaaS</div>
 </div>
 
 <div class="mt-6 text-sm opacity-80">
-Like a TV plugged into a streaming service: the content is produced elsewhere, we consume it at home with our remote — without lock-in.
+Comme la TV branchée sur un service de streaming : le contenu est produit ailleurs, on le consomme chez soi avec sa télécommande — sans verrouillage.
 </div>
 
-<!-- Notes : Messaging analogy also possible (Thunderbird + mail server). The key point: we decouple the tool from the brain. That's what makes the profession's transformation absorbable. -->
+<!-- Notes : Analogie messagerie aussi possible (Thunderbird + serveur de mail). Le point clé : on découple l'outil du cerveau. C'est ce qui rend la mutation du métier absorbable. -->
 
 ---
 layout: two-cols-header
 ---
 
-# 4. The architecture
+# 4. L'architecture
 
 
 ::left::
 
 <diagramme>
 <div class="border rounded-lg p-4 mb-3 shadow-sm bg-white">
-  <b>YOUR MACHINE</b><br/>
-  · Claude Code / Hermes / Pi (harness + agentic loop)<br/>
-  · Academic skills (markdown)<br/>
-  · Files, code, data <i>stay here</i>
+  <b>VOTRE MACHINE</b><br/>
+  · Claude Code / Hermes / Pi (harnais + boucle agentique)<br/>
+  · Skills académiques (markdown)<br/>
+  · Fichiers, code, données <i>restent ici</i>
 </div>
 <div class="text-center text-2xl">⬇ 🔑 API (Bearer)</div>
 <div class="border rounded-lg p-4 shadow-sm bg-white">
-  <b>ILaaS — ESR sovereign and federated cloud</b><br/>
-  · LiteLLM gateway<br/>
-  · Models: Qwen, Mistral, Gemma…<br/>
+  <b>ILaaS — cloud souverain et fédéré de l'ESR</b><br/>
+  · Passerelle LiteLLM<br/>
+  · Modèles : Qwen, Mistral, Gemma…<br/>
   · <i>devllm.ilaas.fr</i>
 </div>
 </diagramme>
@@ -795,27 +801,27 @@ layout: two-cols-header
 
 <div class="pl-6">
 
-### What stays with us
-- Documents, vector database, embeddings
-- Code, repository, security hooks
-- The reasoning, *visible* step by step
+### Ce qui reste chez nous
+- Documents, base vectorielle, embeddings
+- Code, dépôt, hooks de sécurité
+- Le raisonnement *visible*, étape par étape
 
-### What goes into the cloud
-- Only the **necessary context**
-- Document excerpts, code snippets
-- The model computation, then the return
+### Ce qui part dans le cloud
+- Uniquement le **contexte nécessaire**
+- Extraits de documents, snippets de code
+- Le calcul du modèle, puis le retour
 
 <br/>
 
-✓ A bit better-controlled confidentiality — we never expose everything, only the strict necessary. But many other risks ...
+✓ Confidentialité un peu mieux maîtrisée — on n'expose jamais tout, seulement le strict nécessaire. Mais beaucoup d'autres risques ...
 
 </div>
 
-<!-- Notes : What matters to convey: only useful fragments leave the machine. We don't "give our data" to AI. -->
+<!-- Notes : L'important à faire passer : seuls des fragments utiles quittent la machine. On ne « donne pas ses données » à l'IA. -->
 
 ---
 
-# 4. Evolution of open models
+# 4. Evolution des modèles ouverts
 
 
 ![](/img/d7.png)
@@ -824,136 +830,136 @@ layout: two-cols-header
 layout: section
 ---
 
-# 5. 🎬 A second demo
+# 5. 🎬 Une seconde démo
 
-## The review of a research paper, live
+## La review d'un article de recherche, en direct
 
-<!-- Notes : Transition to the live. We make room: the most telling part is what comes. -->
+<!-- Notes : Transition vers le live. On fait de la place : la partie la plus parlante est celle qui vient. -->
 
 ---
 
-# 5. The demo setup
+# 5. Le dispositif de la démo
 
 <div class="grid grid-cols-3 gap-4 text-sm mt-4">
 
 <div class="border-t-4 border-blue-500 rounded-lg p-4 shadow-sm">
-  <b>1. The harness</b><br/>
-  <b>Claude Code</b> — the local agent that observes, reasons, acts, verifies (loop) and stops at each step for our confirmation.
+  <b>1. Le harnais</b><br/>
+  <b>Claude Code</b> — l'agent local qui observe, raisonne, agit, vérifie (boucle) et s'arrête à chaque étape pour notre confirmation.
 </div>
 
 <div class="border-t-4 border-green-500 rounded-lg p-4 shadow-sm">
-  <b>2. The competence</b><br/>
-  <b>"Academic Paper Reviewer"</b> — a skill that turns the agent into a review committee: 7 specialized reviewers.
+  <b>2. La compétence</b><br/>
+  <b>« Academic Paper Reviewer »</b> — un skill qui transforme l'agent en comité de lecture : 7 relecteurs spécialisés.
 </div>
 
 <div class="border-t-4 border-purple-500 rounded-lg p-4 shadow-sm">
-  <b>3. The brain</b><br/>
-  <b>ILaaS</b> — the model runs in an ESR sovereign cloud. We change models without changing tool, nor reflexes.
+  <b>3. Le cerveau</b><br/>
+  <b>ILaaS</b> — le modèle tourne dans un cloud souverain de l'ESR. On change de modèle sans changer d'outil, ni de réflexes.
 </div>
 
 </div>
 
 <div class="mt-6 p-3 bg-amber-50 border border-amber-200 rounded-lg text-sm">
-⚠️ Essential reminder: <b>human in the loop</b>. The research question, the argument and the interpretation remain ours — AI helps with the grunt work.
+⚠️ Rappel essentiel : <b>humain dans la boucle</b>. La question de recherche, l'argument et l'interprétation restent les nôtres — l'IA aide sur la besogne.
 </div>
 
-<!-- Notes : Three independent bricks that compose: harness, competence, brain. This is the red thread of the whole presentation. -->
+<!-- Notes : Trois briques indépendantes qui se composent : harnais, compétence, cerveau. C'est le fil rouge de toute la présentation. -->
 
 ---
 
-# 5. What the "Paper Reviewer" skill does
+# 5. Ce que fait le skill « Paper Reviewer »
 
 <div class="grid grid-cols-2 gap-4 text-sm mt-4">
   <div class="border rounded-lg p-4 shadow-sm">
-  👨‍🏫 <b>7 review agents</b>, like a real editorial committee:
+  👨‍🏫 <b>7 agents de relecture</b>, comme un vrai comité de rédaction :
   <ul>
-  <li>3 thematic reviewers</li>
-  <li>1 methodological reviewer</li>
-  <li>1 citation checker — queries Semantic Scholar to track invented references</li>
+  <li>3 relecteurs thématiques</li>
+  <li>1 relecteur méthodologique</li>
+  <li>1 vérificateur de citations — interroge Semantic Scholar pour traquer les références inventées</li>
   </ul>
   </div>
   <div class="border rounded-lg p-4 shadow-sm">
-  🥊 <b>A "Devil's Advocate"</b> that attacks the thesis:
+  🥊 <b>Un « Devil's Advocate »</b> qui attaque la thèse :
   <ul>
-  <li><b>anti-sycophancy</b> protocol — it cannot back down too quickly under pressure</li>
-  <li>noted concession threshold, to avoid the complacency bias</li>
+  <li>protocole <b>anti-sycophantie</b> — il ne peut pas se rétracter trop vite sous la pression</li>
+  <li>seuil de concession noté, pour éviter le biais de complaisance</li>
   </ul>
   </div>
 </div>
 
 <div class="mt-6 p-3 bg-gray-100 rounded-lg text-center text-sm">
-⚙️ <b>Frame-lock</b>: an AI criticizing a thesis often stays within the frame it was given — hence a structured external look. <br/>The pipeline <b>stops at each step</b> for our validation.
+⚙️ <b>Frame-lock</b> : une IA qui critique une thèse reste souvent dans le cadre qu'on lui a donné — d'où un regard externe structuré. <br/>Le pipeline <b>s'arrête à chaque étape</b> pour notre validation.
 </div>
 
-<!-- Notes : This is the "scientific" heart of the demo. We insist on the guardrails: anti-sycophancy, citation verification, human-in-the-loop. -->
+<!-- Notes : C'est le cœur « scientifique » de la démo. On insiste sur les garde-fous : anti-sycophantie, vérification des citations, human-in-the-loop. -->
 
 ---
 
-# 5. Demo walkthrough *(live)*
+# 5. Déroulé de la démo *(live)*
 
-1. We launch **Claude Code** pointed at ILaaS (one API key, no GPU at home)
-2. We load the "Academic Paper Reviewer" skill
-3. We submit the paper to it — the file stays **local**
-4. **Observe**: the agent reads the paper, breaks it down, looks for weaknesses
-5. **Reason → act → verify**: it produces a structured review, criterion by criterion
-6. We **validate each step** before it continues
+1. On lance **Claude Code** pointé vers ILaaS (une clé API, pas de GPU chez nous)
+2. On charge le skill « Academic Paper Reviewer »
+3. On lui soumet l'article — le fichier reste **local**
+4. **Observer** : l'agent lit l'article, découpe, cherche les faiblesses
+5. **Raisonner → agir → vérifier** : il produit une review structurée, critères par critères
+6. On **valide chaque étape** avant qu'il ne poursuive
 
 <div class="mt-8 text-sm opacity-70 text-center">
-⏱️ Autonomous on the grunt work; the scientific judgment remains ours.
+⏱️ En autonomie sur la besogne ; le jugement scientifique reste nôtre.
 </div>
 
-<!-- Notes : Here we do the real demo. The rest of the speech fits in one sentence: watch the grunt work that is taken off us, not the decision. -->
+<!-- Notes : Ici on fait la démo réelle. Le reste du discours tient en une phrase : regardez la besogne qu'on nous enlève, pas la décision. -->
 
 ---
 
-# 5. Meta-demo: the loop is closed
+# 5. Meta-démo : la boucle est bouclée
 
 <div class="mt-4 p-4 border rounded-lg shadow-sm text-sm">
-This presentation itself has been <b>written, proofread and structured</b> with the same setup:
+Cette présentation elle-même a été <b>rédigée, relue et structurée</b> avec le même dispositif :
 </div>
 
 <div class="grid grid-cols-3 gap-4 text-sm mt-4">
-  <div class="border rounded-lg p-3 shadow-sm">🛠️ <b>The tool</b><br/>Slidev — slides written in Markdown, versioned, reviewed like code</div>
-  <div class="border rounded-lg p-3 shadow-sm">🤖 <b>The agent</b><br/>Claude Code, which drafted and self-reviewed this support</div>
-  <div class="border rounded-lg p-3 shadow-sm">🧠 <b>The brain</b><br/>models from the ILaaS catalog, on sovereign infrastructure</div>
+  <div class="border rounded-lg p-3 shadow-sm">🛠️ <b>L'outil</b><br/>Slidev — des slides écrites en Markdown, versionnées, relues comme du code</div>
+  <div class="border rounded-lg p-3 shadow-sm">🤖 <b>L'agent</b><br/>Claude Code, qui a drafté et auto-reviewé ce support</div>
+  <div class="border rounded-lg p-3 shadow-sm">🧠 <b>Le cerveau</b><br/>des modèles du catalogue ILaaS, en infrastructure souveraine</div>
 </div>
 
 <div class="mt-4 text-sm opacity-80">
-Tomorrow, "making your presentation" or "reviewing a paper" will be done this way: <b>the tool changes, the habit remains, the brain is shared.</b>
+Demain, « faire sa présentation » ou « relire un papier » se fera ainsi : <b>l'outil change, l'habitude reste, le cerveau est mutualisé.</b>
 </div>
 
-<!-- Notes : Strong demonstrative effect. We show that the setup is not a technician's gadget: it produces here, before your eyes, the support you are looking at. -->
+<!-- Notes : Effet démonstratif fort. On montre que le dispositif n'est pas un gadget de technicien : il produit ici, sous vos yeux, le support que vous regardez. -->
 
 
 ---
 layout: center
 ---
 
-# 6. What it changes for the ESR
+# 6. Ce que ça change pour l'ESR
 
 <div class="grid grid-cols-2 gap-4 text-sm mt-4">
   <div Uenclass="border-l-4 border-blue-500 pl-3">
-  🛡️ <b>Sovereignty & trust</b><br/>open source components, data managed in the ESR, co-built usage framework
+  🛡️ <b>Souveraineté & confiance</b><br/>composants open source, données gérées dans l'ESR, cadre d'usage co-construit
   </div>
   <div class="border-l-4 border-green-500 pl-3">
-  🌱 <b>Sobriety</b><br/>zero individual GPU; pooling and frugality (choice of efficient models)
+  🌱 <b>Sobriété</b><br/>zéro GPU individuel ; mutualisation et frugalité (choix de modèles efficients)
   </div>
   <div class="border-l-4 border-purple-500 pl-3">
-  🔓 <b>No lock-in</b><br/>the interface and the model evolve independently; we change models without changing habits
+  🔓 <b>Pas de verrouillage</b><br/>l'interface et le modèle évoluent indépendamment ; on change de modèle sans changer d'habitudes
   </div>
   <div class="border-l-4 border-amber-500 pl-3">
-  💶 <b>Readable costs</b><br/>controlled quotas and consumption, no all-inclusive subscription at a single vendor
+  💶 <b>Coûts lisibles</b><br/>quotas et consommation maîtrisés, pas d'abonnement tout-compris chez un seul fournisseur
   </div>
 </div>
 
 <div class="mt-6 p-3 bg-gray-100 rounded-lg text-center text-sm">
-The best of both worlds: familiar, polished tools backed by powerful models, <b>without commercial dependency</b>.
+Le meilleur des deux mondes : des outils familiers et soignés, adossés à des modèles puissants, <b>sans dépendance commerciale</b>.
 </div>
 
 
 ---
 
-## 6. Where are we?
+## 6. Où en est on ?
 
 
 ![](/img/d16.png)
@@ -966,68 +972,68 @@ The best of both worlds: familiar, polished tools backed by powerful models, <b>
 layout: section
 ---
 
-# 7. 🚨 But at what cost? The problems of AI & agentics
+# 7. 🚨 Mais à quel prix ? Les problèmes de l'IA & de l'agentique
 
-## A technology going too fast to be sustainable?
+## Une technologie qui va trop vite pour être soutenable ?
 
-<!-- Notes : Turning point of the presentation. After showing what the technology enables, we lucidly set out the bill: pace, energy, resources, and a cascade of risks. This is what justifies a usage framework, neither rejection nor enthusiasm. -->
+<!-- Notes : Tournant de la présentation. Après avoir montré ce que la technologie permet, on pose lucidement la facture : rythme, énergie, ressources, et une cascade de risques. C'est ce qui justifie un cadre d'usage, pas un rejet ni un emballement. -->
 
 ---
 zoom: 0.91
 ---
 
-# 7. A technology that moves very fast (too fast?)
+# 7. Une technologie qui va très vite (trop?)
 
 <div class="text-lg text-gray-600 mb-4">
-Every week brings a new model, a new capability. The pace of innovation outruns the <b>frameworks</b> that should govern it.
+Chaque semaine apporte un nouveau modèle, une nouvelle capacité. Le rythme de l'innovation dépasse celui des <b>cadres</b> qui devraient l'encadrer.
 </div>
 
 <div class="grid grid-cols-3 gap-4 text-sm mt-4">
 
 <div class="border-t-1 border-red-500 rounded-lg p-1 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">⚡ A market in permanent acceleration</div>
+  <div class="font-bold text-red-700 mb-2">⚡ Un marché en accélération permanente</div>
   <ul class="space-y-0.5">
-    <li>New models, tools and agents every week</li>
-    <li>Hardware and software needs evolve from one month to the next</li>
-    <li>Hard to follow, evaluate and master over time</li>
+    <li>Nouveaux modèles, outils et agents chaque semaine</li>
+    <li>Les besoins matériels et logiciels évoluent d'un mois à l'autre</li>
+    <li>Difficile de suivre, évaluer et maîtriser dans le temps</li>
   </ul>
 </div>
 
 <div class="border-t-1 border-red-500 rounded-lg p-1 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">🚀 Deploying before evaluating</div>
+  <div class="font-bold text-red-700 mb-2">🚀 Déployer avant d'évaluer</div>
   <ul class="space-y-0.5">
-    <li>Systems ship before being sufficiently tested</li>
-    <li>Risk of blind trust in unverified results</li>
-    <li>Guardrails are built afterwards</li>
+    <li>Les systèmes sortent avant d'être suffisamment testés</li>
+    <li>Risque de confiance aveugle dans des résultats non vérifiés</li>
+    <li>Les garde-fous se construisent après coup</li>
   </ul>
 </div>
 
 <div class="border-t-1 border-red-500 rounded-lg p-1 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">🏛️ A framework that runs behind</div>
+  <div class="font-bold text-red-700 mb-2">🏛️ Un cadre qui court après</div>
   <ul class="space-y-0.5">
-    <li>Legal (GDPR, AI Act) and ethics in permanent catch-up</li>
-    <li>Institutions, training, risk culture lagging behind</li>
-    <li>Baseline standards set by companies, not by the public authorities</li>
+    <li>Juridique (RGPD, AI Act) et éthique en rattrapage permanent</li>
+    <li>Institutions, formation, culture du risque en retard</li>
+    <li>Normes socles fixées par les entreprises, pas par la puissance publique</li>
   </ul>
 </div>
 
 </div>
 
 <div class="border-t-1 border-amber-500 rounded-lg mt-4 ">
-  <div class="font-bold text-amber-700 mb-2">🧠 The human factor: not <b>ONLY</b> a collective capacity</div>
+  <div class="font-bold text-amber-700 mb-2">🧠 Le facteur humain : pas <b>QU</b>'une capacité collective</div>
   <ul>
-    <li><b>Individual mastery</b> : our capacity to grasp, use and keep control of the tools: <i>not just an institutional guardrail</i></li>
-    <li><b>Meaning of work</b>, especially research: understand, verify, correct, learn: <i>not just produce</i></li>
-    <li>If the tool does everything for us, <b>what will we have learned</b> ? A use that delegates without understanding impoverishes training and expertise</li>
+    <li><b>Maîtrise individuelle</b> : notre capacité à appréhender, utiliser et garder la main sur les outils: <i>pas seulement un garde-fou institutionnel</i></li>
+    <li><b>Sens du travail</b>, en particulier de recherche : comprendre, vérifier, corriger, apprendre: <i>pas juste produire</i></li>
+    <li>Si l'outil fait tout à notre place, <b>qu'aurons-nous appris</b> ? Un usage qui délègue sans comprendre appauvrit la formation et l'expertise</li>
   </ul>
 </div>
 
 <div class="mt-4 p-1 bg-red-50 border border-red-200 rounded-lg text-sm text-center">
-⚠️ Efficiency is not sustainability: the performance of the technology outstrips our capacity to take it on <BR></BR>
- <b>collectively</b> (frameworks, energy) but also <b>individually</b> (mastery, meaning of work, learning).
+⚠️ L'efficacité n'est pas la soutenabilité : la performance de la technologie dépasse notre capacité à l'assumer <BR></BR>
+ <b>collectivement</b> (cadres, énergie) mais aussi <b>individuellement</b> (maîtrise, sens du travail, apprentissage).
 </div>
 
-<!-- Notes : First part of the bill: the pace. Remind that the European AI Act comes into force gradually, and only covers part of the field. -->
+<!-- Notes : Premier volet de la facture : le rythme. Rappeler que l'AI Act européen entre en application progressivement, et ne couvre qu'une partie du champ. -->
 
 <style>
 li {
@@ -1053,58 +1059,58 @@ td {
 zoom: 0.92
 ---
 
-# 7. The environmental and material cost of AI
+# 7. Le coût environnemental et matériel de l'IA
 
 <div class="text-lg text-gray-600 mb-2">
-Behind the "cloud" and the "free", there are vast very physical infrastructures, hungry for <b>energy</b>, <b>water</b> and <b>materials</b>.
+Derrière le « cloud » et le « gratuit », il y a de vastes infrastructures bien physiques, gourmandes en <b>énergie</b>, en <b>eau</b> et en <b>matériaux</b>.
 </div>
 
 <div class="grid grid-cols-2 gap-4 text-sm mt-2">
 
 <div class="border-t-2 border-red-500 rounded-lg p-2 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">⚡ Skyrocketing energy consumption</div>
+  <div class="font-bold text-red-700 mb-2">⚡ Une consommation d'énergie qui explose</div>
   <ul class="space-y-1">
-    <li>Training a large model consumes the electricity of hundreds of households over a year</li>
-    <li>Usage (each request) adds permanent and growing consumption</li>
-    <li>Data centers boost electrical demand worldwide</li>
+    <li>Entraîner un grand modèle consomme l'électricité de centaines de foyers sur un an</li>
+    <li>L'usage (chaque requête) ajoute une consommation permanente en croissance</li>
+    <li>Les data centers dopent la demande électrique dans le monde entier</li>
   </ul>
 </div>
 
 <div class="border-t-2 border-red-500 rounded-lg p-2 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">💧 Energy… but also water</div>
+  <div class="font-bold text-red-700 mb-2">💧 De l'énergie… mais aussi de l'eau</div>
   <ul class="space-y-1">
-    <li>Huge volumes of water to cool the machines</li>
-    <li>Direct competition with local human and agricultural uses</li>
-    <li>Growing footprint in regions already under water stress</li>
+    <li>Énormes volumes d'eau pour refroidir les machines</li>
+    <li>Concurrence directe avec les usages humains et agricoles locaux</li>
+    <li>Empreinte croissante dans des régions déjà en stress hydrique</li>
   </ul>
 </div>
 
 <div class="border-t-2 border-red-500 rounded-lg p-2 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">⛏️ Natural resources at stake</div>
+  <div class="font-bold text-red-700 mb-2">⛏️ Des ressources naturelles en jeu</div>
   <ul class="space-y-1">
-    <li>Minerals and rare earths for chips and equipment</li>
-    <li>Rapid hardware turnover → overconsumption</li>
-    <li>Carbon footprint and waste from extraction to decommissioning</li>
+    <li>Minerais et terres rares pour les puces et l'équipement</li>
+    <li>Renouvellement rapide du matériel → surconsommation</li>
+    <li>Empreinte carbone et déchets de la chaîne d'extraction au démantèlement</li>
   </ul>
 </div>
 
 <div class="border-t-2 border-red-500 rounded-lg p-2 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">🌍 A barely sustainable model</div>
+  <div class="font-bold text-red-700 mb-2">🌍 Un modèle peu soutenable</div>
   <ul class="space-y-1">
-    <li>"Sovereign AI" goal but increased dependency on infrastructures</li>
-    <li>The environmental cost is largely invisibilized (externalized)</li>
-    <li>Growth curve incompatible with climate commitments</li>
+    <li>Objectif d'« IA souveraine » mais dépendance accrue aux infrastructures</li>
+    <li>Le coût environnemental est largement invisibilisé (externalisé)</li>
+    <li>Courbe de croissance incompatible avec les engagements climatiques</li>
   </ul>
 </div>
 
 </div>
 
 <div class="mt-3 p-1 bg-red-50 border border-red-200 rounded-lg text-sm text-center">
-💡 AI tools must also answer the question <b>"at what price?"</b> — energy, water, carbon, materials. <BR></BR>
-The cost must be made <b><i>visible</i></b> for the end user.
+💡 Les outils d'IA doivent répondre aussi à la question <b>« à quel prix ? »</b> — énergie, eau, carbone, matériaux. <BR></BR>
+Il faut rendre le coût <b><i>visible</i></b> pour l'utilisateur final.
 </div>
 
-<!-- Notes : Second part of the bill, the hardest to convey: the material and environmental cost. Figures to update according to the latest studies (training vs inference, water of data centers). -->
+<!-- Notes : Deuxième volet de la facture, le plus dur à faire passer : le coût matériel et environnemental. Chiffres à actualiser selon les dernières études (entraînement vs inférence, eau des data centers). -->
 <style>
 li {
   font-size: 1em;
@@ -1119,71 +1125,71 @@ li {
 zoom: 0.95
 ---
 
-# 7. Beyond the environment, a cascade of risks
+# 7. Au-delà de l'environnement, une cascade de risques
 
 <div class="grid grid-cols-3 gap-4 text-sm mt-2">
 
 <div class="border-t-2 border-red-500 rounded-lg p-2 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">🎯 Reliability & hallucinations</div>
+  <div class="font-bold text-red-700 mb-2">🎯 Fiabilité & hallucinations</div>
   <ul class="space-y-1">
-    <li>False yet very convincing answers</li>
-    <li>Hard to detect without human expertise</li>
-    <li>Increased risk when the agent <b>acts</b> autonomously</li>
+    <li>Des réponses fausses, pourtant très convaincantes</li>
+    <li>Difficile à détecter sans expertise humaine</li>
+    <li>Risque accru quand l'agent <b>agit</b> de manière autonome</li>
   </ul>
 </div>
 
 <div class="border-t-2 border-red-500 rounded-lg p-2 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">🔒 Security & sovereignty</div>
+  <div class="font-bold text-red-700 mb-2">🔒 Sécurité & souveraineté</div>
   <ul class="space-y-1">
-    <li>Leaks of sensitive data via the requests</li>
-    <li>Dependence on foreign private players</li>
-    <li>Agents capable of actions: broader attack surface</li>
+    <li>Fuites de données sensibles via les requêtes</li>
+    <li>Dépendance à des acteurs privés étrangers</li>
+    <li>Agents capables d'actions : surface d'attaque élargie</li>
   </ul>
 </div>
 
 <div class="border-t-2 border-red-500 rounded-lg p-2 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">🧑‍💻 Employment & skills</div>
+  <div class="font-bold text-red-700 mb-2">🧑‍💻 Emploi & compétences</div>
   <ul class="space-y-1">
-    <li>Deep transformation of some professions</li>
-    <li>Risk of deskilling / erosion of know-how</li>
-    <li>Unequal access to training and tools</li>
+    <li>Transformation profonde de certains métiers</li>
+    <li>Risque de déqualification / d'érosion des savoir-faire</li>
+    <li>Inégalités d'accès à la formation et aux outils</li>
   </ul>
 </div>
 
 <div class="border-t-2 border-red-500 rounded-lg p-2 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">🧭 Bias & discrimination</div>
+  <div class="font-bold text-red-700 mb-2">🧭 Biais & discrimination</div>
   <ul class="space-y-1">
-    <li>Biases inherited from the training data</li>
-    <li>Amplification of stereotypes at scale</li>
-    <li>Difficulty of auditing and guaranteeing fairness</li>
+    <li>Des biais hérités des données d'entraînement</li>
+    <li>Amplification de stéréotypes à grande échelle</li>
+    <li>Difficulté d'auditer et de garantir l'équité</li>
   </ul>
 </div>
 
 <div class="border-t-2 border-red-500 rounded-lg p-2 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">📰 Disinformation</div>
+  <div class="font-bold text-red-700 mb-2">📰 Désinformation</div>
   <ul class="space-y-1">
-    <li>Mass generation of false or misleading content</li>
-    <li>Fraud, deepfakes, manipulation of opinion</li>
-    <li>Cost of verification and trust</li>
+    <li>Génération massive de contenus faux ou trompeurs</li>
+    <li>Fraude, deepfakes, manipulation de l'opinion</li>
+    <li>Coût de la vérification et de la confiance</li>
   </ul>
 </div>
 
 <div class="border-t-2 border-red-500 rounded-lg p-2 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">⚖️ Responsibility & ethics</div>
+  <div class="font-bold text-red-700 mb-2">⚖️ Responsabilité & éthique</div>
   <ul class="space-y-1">
-    <li>Who is responsible for an agentic decision?</li>
-    <li>Lack of transparency and explainability</li>
-    <li>Ethical and regulatory framework still incomplete</li>
+    <li>Qui est responsable d'une décision agentique ?</li>
+    <li>Manque de transparence et d'explicabilité</li>
+    <li>Cadre éthique et réglementaire encore incomplet</li>
   </ul>
 </div>
 
 </div>
 
 <div class="mt-2 p-2 bg-red-50 border border-red-200 rounded-lg text-sm text-center">
-🚨 So many reasons neither to get carried away nor to reject: but to <b>frame, measure and use with sobriety and a critical mind</b>.
+🚨 Autant de raisons de ne pas s'emballer ni rejeter : mais de <b>cadrer, mesurer et utiliser avec sobriété et esprit critique</b>.
 </div>
 
-<!-- Notes : Third part: the other risks. Continues onto "What now?" — an agenda of research and responsible use (mitigation, charter, training). -->
+<!-- Notes : Troisième volet : les autres risques. Enchaîne sur « Et maintenant ? » — un agenda de recherche et d'usage responsable (mitigation, charte, formation). -->
 
 <style>
 li {
@@ -1197,76 +1203,76 @@ li {
 
 ---
 
-# 8. The software supply chain under pressure from agents
+# 8. La supply chain logicielle sous pression des agents
 
 <div class="text-sm text-gray-600 mb-2">
-Agents compress the "write → commit → push" cycle: a productivity gain, but one that bypasses the guardrails of the software supply chain.
+Les agents compressent le cycle « écrire → commit → push » : un gain de productivité, mais qui court-circuite les garde-fous de la chaîne d'approvisionnement logicielle.
 </div>
 
 <div class="grid grid-cols-3 gap-4 text-sm mt-2">
 
 <div class="border-t-2 border-red-500 rounded-lg p-2 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">🔀 Stochastic reuse</div>
+  <div class="font-bold text-red-700 mb-2">🔀 Réutilisation stochastique</div>
   <ul class="space-y-1">
-    <li>The agent picks, by resemblance, from packages and snippets it understands poorly</li>
-    <li>Risk of <b>dependency confusion</b>: an internal component replaced by a malicious homonym on a public registry</li>
-    <li>Mass-generated and replicated code = amplification of the attack surface</li>
+    <li>L'agent pioche, par ressemblance, dans des paquets et extraits qu'il comprend mal</li>
+    <li>Risque de <b>dependency confusion</b> : un composant interne remplacé par un homonyme malveillant sur un registre public</li>
+    <li>Du code généré et répliqué en masse = amplification de la surface d'attaque</li>
   </ul>
 </div>
 
 <div class="border-t-2 border-red-500 rounded-lg p-2 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">🧾 Unverified provenance chain</div>
+  <div class="font-bold text-red-700 mb-2">🧾 Chaîne de provenance non vérifiée</div>
   <ul class="space-y-1">
-    <li>Origin and integrity of code and dependencies unverified (SBOM, signatures)</li>
-    <li>Weak traceability: who produced what, when, from which source?</li>
-    <li>Possible upstream poisoning: traps the agent reuses "by trust"</li>
+    <li>Origine et intégrité du code et des dépendances non vérifiées (SBOM, signatures)</li>
+    <li>Traçabilité faible : qui a produit quoi, quand, à partir de quelle source ?</li>
+    <li>Empoisonnement possible en amont : des pièges que l'agent réutilise « par confiance »</li>
   </ul>
 </div>
 
 <div class="border-t-2 border-red-500 rounded-lg p-2 shadow-sm">
-  <div class="font-bold text-red-700 mb-2">⚡ Accelerated commit / push</div>
+  <div class="font-bold text-red-700 mb-2">⚡ Commit / push accéléré</div>
   <ul class="space-y-1">
-    <li>The agent commits and pushes at high speed, often without systematic human review</li>
-    <li>Near-instant propagation of vulnerabilities across the whole fleet</li>
-    <li>Invisible security debt: automated "fixes" that introduce new ones</li>
+    <li>L'agent commit et pousse à grande vitesse, souvent sans revue humaine systématique</li>
+    <li>Propagation quasi instantanée des vulnérabilités dans tout le parc</li>
+    <li>Dette de sécurité invisible : des « correctifs » automatisés qui en introduisent de nouveaux</li>
   </ul>
 </div>
 
 </div>
 
 <div class="mt-2 p-2 bg-red-50 border border-red-200 rounded-lg text-sm text-center">
-🚨 Agents shift the risk: from a vulnerability <b>analysis by analysis</b> toward a <b>systemic contamination of the supply chain</b>.
+🚨 Les agents déplacent le risque : d'une vulnérabilité <b>analyse par analyse</b> vers une contamination <b>systémique de la chaîne d'approvisionnement</b>.
 </div>
 
 ---
 layout: center
 ---
 
-# 9. What now ?
+# 9. Et maintenant ?
 
-1. 🔬 **Continue the research** — <i>e.g.</i> creation of 2 new joint research teams **IRISA/INRIA center** (generative AI, reproducibility & scientific discoveries) ; **a PEPR being written**
+1. 🔬 **Poursuivre la recherche** — <i>e.g.</i> création de 2 nouvelles équipes de recherche commune **IRISA/centre INRIA** (IA générative, reproductibilité & découvertes scientifiques) ; **un PEPR en cours d'écriture**
 
    <div class="flex items-center justify-center gap-8 mt-4">
      <a href="https://hywokx.alaua.fr/" target="_blank" class="flex flex-col items-center gap-2">
-       <img src="/img/qrcode-eq1.png" class="h-24 w-24" alt="Team 1"/>
-       <span class="text-xs font-bold text-emerald-300">team 1 site</span>
+       <img src="/img/qrcode-eq1.png" class="h-24 w-24" alt="Équipe 1"/>
+       <span class="text-xs font-bold text-emerald-300">site équipe 1</span>
      </a>
      <a href="https://blog.mathieuacher.com/talk-enhancer-2026" target="_blank" class="flex flex-col items-center gap-2">
-       <img src="/img/qrcode-eq2.png" class="h-24 w-24" alt="Team 2"/>
-       <span class="text-xs font-bold text-sky-300">team 2 pres</span>
+       <img src="/img/qrcode-eq2.png" class="h-24 w-24" alt="Équipe 2"/>
+       <span class="text-xs font-bold text-sky-300">pres équipe 2</span>
      </a>
    </div>
 
-2. 📈 **Extend** experimentation in a reasoned way — PhD students, teams, services
-3. 🤝 **Pool** resources at national scale — CINES (GENCI), AMUE, DINUM
-4. 📋 **Formalize** usages — charter, usage framework
-5. 🎓 **Train** staff and students (on the technology and its use)
-6. ⚠️ **Understand and try to mitigate** all the risks linked to agentics
-7. 🧩 **Reinvent our system** — Race for papers, citations, calls for projects, ...
+2. 📈 **Étendre** l'expérimentation de manière raisonnée — doctorants, équipes, services
+3. 🤝 **Mutualiser** les ressources à l'échelle nationale — CINES (GENCI), AMUE, DINUM
+4. 📋 **Formaliser** les usages — charte, cadre d'usage
+5. 🎓 **Former** personnels et étudiants (sur la technologie et son usage)
+6. ⚠️ **Comprendre et essayer de mitiger** l'ensemble des risques liés à l'agentique
+7. 🧩 **Réinventer notre système** — Course aux articles, aux citations, appel à projets, ...
 
 
 
-<!-- Notes : Opening. If the rector wishes, propose a hands-on workshop for her teams. -->
+<!-- Notes : Ouverture. Si la rectrice le souhaite, proposer un atelier de prise en main pour ses équipes. -->
 
 
 
@@ -1276,13 +1282,13 @@ layout: cover
 
 <div class="mt-8 text-xl font-bold">
 
-## Thank you — time for your questions.
+## Merci — place à vos questions.
 
 </div>
 
 <div v-click class="mt-8 text-sm font-bold">
 
-[And if we go further ...](https://olivier.barais.fr/agentic.module0)
+[Et si on allait plus loin ...](https://olivier.barais.fr/agentic.module0)
 
 
 </div>
